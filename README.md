@@ -5,7 +5,7 @@
   <p>
     <a href="api-docs/"><strong>Документація API</strong></a>
     &nbsp;·&nbsp;
-    <a href="LICENSE"><strong>Ліцензія</strong></a>
+    <a href="LICENSE.txt"><strong>Ліцензія</strong></a>
   </p>
   <br />
   <img alt=".NET 10" src="https://img.shields.io/badge/.NET-10-512BD4?logo=dotnet&logoColor=white" />
