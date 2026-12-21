@@ -1,6 +1,23 @@
-# Foxtrot Store Backend
-
-**Foxtrot Store Backend** — серверна частина e-commerce платформи, побудована на ASP.NET Core. API відповідає за каталог товарів, категорії та бренди, багатомовний вміст, акційні пропозиції, облікові записи користувачів, кошик і замовлення.
+<div align="center">
+  <h1>FOXTROT STORE BACKEND</h1>
+  <p><strong>Універсальний REST API для e-commerce</strong></p>
+  <p>Backend, самостійно розроблений у межах командного проєкту — копії магазину Foxtrot. API не прив’язаний до конкретного магазину або frontend-клієнта.</p>
+  <p>
+    <a href="api-docs/"><strong>Документація API</strong></a>
+    &nbsp;·&nbsp;
+    <a href="LICENSE"><strong>Ліцензія</strong></a>
+  </p>
+  <br />
+  <img alt=".NET 10" src="https://img.shields.io/badge/.NET-10-512BD4?logo=dotnet&logoColor=white" />
+  <img alt="ASP.NET Core" src="https://img.shields.io/badge/ASP.NET_Core-Web_API-512BD4?logo=dotnet&logoColor=white" />
+  <img alt="C#" src="https://img.shields.io/badge/C%23-Backend-239120?logo=csharp&logoColor=white" />
+  <img alt="Entity Framework Core" src="https://img.shields.io/badge/Entity_Framework_Core-10-512BD4?logo=dotnet&logoColor=white" />
+  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-Database-4479A1?logo=mysql&logoColor=white" />
+  <img alt="Aiven" src="https://img.shields.io/badge/Aiven-Managed_Database-FF4F00?logo=aiven&logoColor=white" />
+  <img alt="JWT" src="https://img.shields.io/badge/JWT-Authentication-000000?logo=jsonwebtokens&logoColor=white" />
+  <img alt="xUnit" src="https://img.shields.io/badge/xUnit-Tests-512BD4?logo=xunit&logoColor=white" />
+  <img alt="GNU GPL v3.0" src="https://img.shields.io/badge/License-GPL--3.0-blue.svg" />
+</div>
 
 ## Контекст проєкту
 
