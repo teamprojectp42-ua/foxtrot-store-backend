@@ -1,4 +1,4 @@
-<div align="center">       
+<div align="center">      
   <h1>FOXTROT STORE BACKEND</h1>
   <p><strong>Універсальний REST API для e-commerce</strong></p>
   <p>Backend, самостійно розроблений у межах командного проєкту — копії магазину Foxtrot. API не прив’язаний до конкретного магазину або frontend-клієнта.</p>
